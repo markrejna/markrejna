@@ -3,18 +3,19 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mark Rejna | Chemical Engineer</title>
-  <!--<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23003262'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='white' font-family='sans-serif' font-weight='bold' font-size='10'%3EMR%3C/text%3E%3C/svg%3E">-->
   <link rel="icon" type="image/png" href="./assets/images/MR logo blue+white.png">
-  <!--<link rel="icon" type="image/png" href="./assets/images/MR logo white+blue.png">-->
-  <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap">
+  <meta name="description" content="Mark Rejna’s chemical engineering projects, bioprocess design work and research at UC Berkeley and Lawrence Berkeley National Laboratory.">
+  <meta property="og:title" content="Mark Rejna | Chemical Engineering at UC Berkeley">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Explore Mark Rejna’s work in bioprocess engineering, metal homeostasis and computational biology.">
+  <!-- Before publishing, use the full public URL of your preferred share image. -->
+  <meta property="og:image" content="./assets/images/Composite%20Picture%2026-27.jpg">
 </head>
 
 <body>
@@ -24,11 +25,11 @@
       <div class="logo">Mark Rejna - Chemical Engineering at UC Berkeley</div>
       <nav class="navbar">
         <ul class="navbar-list">
-          <li class="navbar-item"><button class="navbar-link active" data-nav-link>About</button></li>
-          <li class="navbar-item"><button class="navbar-link" data-nav-link>Resume</button></li>
-          <li class="navbar-item"><button class="navbar-link" data-nav-link>Portfolio</button></li>
-          <li class="navbar-item"><button class="navbar-link" data-nav-link>Research</button></li>
-          <li class="navbar-item"><button class="navbar-link" data-nav-link>Contact</button></li>
+          <li><a class="navbar-link" href="#about">About</a></li>
+          <li><a class="navbar-link" href="#resume">Resume</a></li>
+          <li><a class="navbar-link" href="#portfolio">Portfolio</a></li>
+          <li><a class="navbar-link" href="#research">Research</a></li>
+          <li><a class="navbar-link" href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -38,7 +39,8 @@
     <aside class="sidebar">
       <div class="sidebar-info">
         <figure class="avatar-box">
-          <img src="./assets/images/Composite Picture 26-27.jpg" alt="Mark Rejna" width="120">
+          <span aria-hidden="true">MR</span>
+          <img src="./assets/images/Composite Picture 26-27.jpg" alt="Mark Rejna" width="120" height="120">
         </figure>
 
         <div class="info-content">
@@ -48,27 +50,26 @@
         </div>
       </div>
 
-      <div class="sidebar-info_more">
+      <button id="toggle" aria-controls="contacts" aria-expanded="false">Contact details</button>
+      <div id="contacts">
         <div class="separator"></div>
         <ul class="contacts-list">
           <li class="contact-item">
-            <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+            <div class="icon-box"><ion-icon name="mail-outline" aria-hidden="true"></ion-icon></div>
             <div class="contact-info">
               <p class="contact-title">Email</p>
               <a href="mailto:mark.rejna@berkeley.edu" class="contact-link">mark.rejna@berkeley.edu</a>
             </div>
           </li>
-
           <li class="contact-item">
-            <div class="icon-box"><ion-icon name="phone-portrait-outline"></ion-icon></div>
+            <div class="icon-box"><ion-icon name="mail-outline" aria-hidden="true"></ion-icon></div>
             <div class="contact-info">
-              <p class="contact-title">Phone</p>
-              <a href="tel:+15109772538" class="contact-link">+1 (510) 977-2538</a>
+              <p class="contact-title">Personal email</p>
+              <a href="mailto:mark.rejna@gmail.com" class="contact-link">mark.rejna@gmail.com</a>
             </div>
           </li>
-
           <li class="contact-item">
-            <div class="icon-box"><ion-icon name="location-outline"></ion-icon></div>
+            <div class="icon-box"><ion-icon name="location-outline" aria-hidden="true"></ion-icon></div>
             <div class="contact-info">
               <p class="contact-title">Location</p>
               <address>Berkeley, California, USA</address>
@@ -76,26 +77,25 @@
           </li>
         </ul>
 
-        <div class="separator"></div>
+      </div>
 
         <ul class="social-list">
           <li class="social-item">
-            <a href="https://www.linkedin.com/in/markrejna/" class="social-link" target="_blank">
-              <ion-icon name="logo-linkedin"></ion-icon> LinkedIn
+            <a href="https://www.linkedin.com/in/markrejna/" class="social-link" target="_blank" rel="noopener noreferrer">
+              <ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon> LinkedIn
             </a>
           </li>
           <li class="social-item">
-            <a href="https://instagram.com/markrejna" class="social-link" target="_blank">
-              <ion-icon name="logo-instagram"></ion-icon> Instagram
+            <a href="https://instagram.com/markrejna" class="social-link" target="_blank" rel="noopener noreferrer">
+              <ion-icon name="logo-instagram" aria-hidden="true"></ion-icon> Instagram
             </a>
           </li>
         </ul>
-      </div>
     </aside>
 
     <div class="main-content">
 
-      <article class="about active" data-page="about">
+      <article class="about" data-page="about">
         <header>
           <h2 class="article-title">About Me</h2>
         </header>
@@ -105,28 +105,28 @@
           <p>Currently, I work as an Undergraduate Researcher in the Merchant Lab at UC Berkeley and as a Research Assistant at the Lawrence Berkeley National Laboratory's Molecular Foundry. My research focuses on algal molecular biology and metal homeostasis, where I use systems biology, bioinformatics, and AI-assisted computational methods to investigate copper-associated regulatory pathways in photosynthetic algae. I also maintain a strong interest in neurodegenerative disease research.</p>
         </section>
 
-        <section class="service">
-          <h3 class="h3 section-subtitle">Licenses & Certifications</h3>
-          <ul class="cert-list">
-            <li class="cert-item">
-              <h4 class="cert-item-title">QB3 Lab Fundamentals Bootcamp</h4>
-              <p class="cert-item-text">Issued Jun 2026 by California Institute for Quantitative Biosciences at UC Berkeley</p>
-            </li>
-            <li class="cert-item">
-              <h4 class="cert-item-title">International Baccalaureate Diploma</h4>
-              <p class="cert-item-text">Issued May 2023 by International Baccalaureate</p>
-            </li>
-            <li class="cert-item">
-              <h4 class="cert-item-title">Yachtmaster Coastal Certificate of Competence</h4>
-              <p class="cert-item-text">Issued Aug 2023 by Ministerstvo dopravy ČR</p>
-            </li>
-            <li class="cert-item">
-              <h4 class="cert-item-title">Restricted Operator's Certificate (SRC)</h4>
-              <p class="cert-item-text">Issued Jan 2024 by Český telekomunikační úřad</p>
-            </li>
-          </ul>
+        <section>
+          <h3 class="section-subtitle">Featured Work</h3>
+          <div class="features">
+            <!-- PHOTO slots. Replace each SVG with the commented image above it. -->
+            <a class="feature" href="#bimekizumab">
+              <img src="assets/images/bimekizumab.webp" alt="Bimekizumab Bioprocess Design Poster">
+              <div><small>Bioprocess engineering</small><h4>Bimekizumab Bioprocess Design</h4><p>Designing a commercial manufacturing process for a therapeutic antibody.</p></div>
+              <strong>View project →</strong>
+            </a>
+            <a class="feature" href="#capstone">
+              <img src="assets/images/capstone.webp" alt="CO₂ to Ethanol Process Flow Diagram">
+              <div><small>Chemical engineering</small><h4>CO₂-to-Ethanol Plant Design</h4><p>Modelling a plant that converts captured carbon dioxide into fuel-grade ethanol.</p></div>
+              <strong>View project →</strong>
+            </a>
+            <a class="feature" href="#research">
+              <!-- <img src="assets/images/research.jpg" alt=""> -->
+              <svg viewBox="0 0 200 120" aria-hidden="true"><path d="M30 40 C78 -34 122 114 170 40"/><path d="M30 48 C78 -26 122 122 170 48"/><path d="M30 56 C78 -18 122 130 170 56"/><path d="M30 64 C78 -10 122 138 170 64"/><path d="M30 72 C78 -2 122 146 170 72"/><path d="M30 80 C78 6 122 154 170 80"/></svg>
+              <div><small>Publication</small><h4>Amyloid Nucleation and Aggregation</h4><p>A review of how amyloid aggregates form in neurodegenerative diseases.</p></div>
+              <strong>View publication →</strong>
+            </a>
+          </div>
         </section>
-
         <section class="testimonials">
           <h3 class="h3 section-subtitle">Honors & Awards</h3>
           <ul class="awards-list">
@@ -148,6 +148,27 @@
             </li>
           </ul>
         </section>
+        <section class="service">
+          <h3 class="h3 section-subtitle">Licenses & Certifications</h3>
+          <ul class="cert-list">
+            <li class="cert-item">
+              <h4 class="cert-item-title">QB3 Lab Fundamentals Bootcamp</h4>
+              <p class="cert-item-text">Issued Jun 2026 by California Institute for Quantitative Biosciences at UC Berkeley</p>
+            </li>
+            <li class="cert-item">
+              <h4 class="cert-item-title">International Baccalaureate Diploma</h4>
+              <p class="cert-item-text">Issued May 2023 by International Baccalaureate</p>
+            </li>
+            <li class="cert-item">
+              <h4 class="cert-item-title">Yachtmaster Coastal Certificate of Competence</h4>
+              <p class="cert-item-text">Issued Aug 2023 by Ministerstvo dopravy ČR</p>
+            </li>
+            <li class="cert-item">
+              <h4 class="cert-item-title">Restricted Operator's Certificate (SRC)</h4>
+              <p class="cert-item-text">Issued Jan 2024 by Český telekomunikační úřad</p>
+            </li>
+          </ul>
+        </section>
       </article>
 
       <article class="resume" data-page="resume">
@@ -161,98 +182,159 @@
           </div>
           <ol class="timeline-list">
             <li class="timeline-item">
-              <h4 class="timeline-item-title">University of California, Berkeley</h4>
-              <span class="timeline-date">Aug 2023 — May 2027 (expected)</span>
+              <details open>
+                <summary>
+                  <span class="badge"><span aria-hidden="true">Cal</span><img src="assets/images/logos/berkeley.png" alt=""></span>
+                  <span><strong class="timeline-item-title">University of California, Berkeley</strong>
+                    <span class="timeline-date">Aug 2023 — May 2027 (expected)</span>
+                  </span>
+                </summary>
+                <p>B.S. in Chemical Engineering · Biotechnology concentration · Data Science minor</p>
               <p class="timeline-text">
                 <strong>Relevant Coursework:</strong> Biochemical Engineering, Chemical Process Analysis, Chemical Process Design, Dynamics and Controls of Chemical Processes, Chemical Engineering Laboratory, Chemical Kinetics & Reaction Engineering, Fluid Mechanics & Heat Transfer, Mass Transport & Separation Processes, Thermodynamics, Engineering Molecules, Physical Chemistry, Organic Chemistry, General Chemistry & Quantitative Analysis, Computer Programming for Engineers, Physics for Engineers, Multivariable Calculus, Linear Algebra & Differential Equations, Principles & Techniques of Data Science.<br>
-                <strong>Cal Ice Hockey:</strong> Franchise all-time #3 player in goals and #5 in points<br>
-                <strong>Sigma Nu Beta Psi:</strong> Chaplain, LEAD Chair, Recruitment Chair
-              </p>
+</p>
+              </details>
             </li>
             <li class="timeline-item">
-              <h4 class="timeline-item-title">The English College in Prague</h4>
-              <span class="timeline-date">Sep 2018 — May 2023</span>
+              <details>
+                <summary>
+                  <span class="badge"><span aria-hidden="true">ECP</span><img src="assets/images/logos/ecp-crest.png" alt=""></span>
+                  <span><strong class="timeline-item-title">The English College in Prague</strong>
+                    <span class="timeline-date">Sep 2018 — May 2023</span>
+                  </span>
+                </summary>
               <p class="timeline-text">
                 International Baccalaureate Diploma | Grade: 39 IB Points (91st percentile worldwide)<br>
                 Higher Level: Mathematics AA (6), Physics (6), Chemistry (7)<br>
                 Standard Level: Computer Science (7), English A (5), German B (5)<br>
                 Extended Essay: Physics - Eddy Current Brakes (A)
               </p>
+              </details>
             </li>
           </ol>
         </section>
-
         <section class="timeline">
           <div class="title-wrapper">
-            <h3 class="h3">Projects</h3>
+            <h3 class="h3">Research and Professional Experience</h3>
           </div>
           <ol class="timeline-list">
             <li class="timeline-item">
-              <h4 class="timeline-item-title">Bimekizumab Bioprocess Design - Biochemical Engineering Team Project, UC Berkeley</h4>
-              <span class="timeline-date">Fall 2026</span>
+              <details>
+                <summary>
+                  <span class="badge"><span aria-hidden="true">Cal</span><img src="assets/images/logos/berkeley.png" alt=""></span>
+                  <span><strong class="timeline-item-title">Undergraduate Researcher - Merchant Lab, UC Berkeley</strong>
+                    <span class="timeline-date">May 2026 - Present</span>
+                  </span>
+                </summary>
+              <p class="timeline-text">Conducting research in algal molecular biology and metal homeostasis under Prof. Sabeeha Merchant and Dr. Anne Glaesener. Investigating the function of Copper Response Regulator 1 (CRR1) in cellular metal economy and nutrient regulation in photosynthetic algae using cell culture, PCR, RT-qPCR, protein extraction, and immunoblotting.</p>
+              </details>
+            </li>
+            <li class="timeline-item">
+              <details>
+                <summary>
+                  <span class="badge"><span aria-hidden="true">LBNL</span><img src="assets/images/logos/lbnl.png" alt=""></span>
+                  <span><strong class="timeline-item-title">Research Assistant - Molecular Foundry, Lawrence Berkeley National Laboratory</strong>
+                    <span class="timeline-date">May 2026 - Present</span>
+                  </span>
+                </summary>
+              <p class="timeline-text">Conducting research at The Molecular Foundry, LBNL, in collaboration with Dr. Crysten Blaby and the Merchant Lab. Investigating algal metal homeostasis using bioinformatics, sequence and protein domain analysis, and structural modelling, with a focus on the evolutionary conservation and potential independent function of CRR1's cysteine-rich C-terminal region.</p>
+              </details>
+            </li>
+            <li class="timeline-item">
+              <details>
+                <summary>
+                  <span class="badge"><span aria-hidden="true">BPT</span><img src="assets/images/logos/bpt.png" alt=""></span>
+                  <span><strong class="timeline-item-title">Medical Research Intern - Berkeley Pharma Tech</strong>
+                    <span class="timeline-date">January 2026 - May 2026</span>
+                  </span>
+                </summary>
+              <p class="timeline-text">Conducted literature-based research on immune–brain interactions and neuroinflammation in Alzheimer’s disease. Co-authored the review paper "Microglia and Neuroinflammation in Alzheimer’s Disease: A Review," which is pending publication in the <i>Berkeley Pharma Tech Journal of Medicine (BPTJM)</i>.</p>
+              </details>
+            </li>
+            <li class="timeline-item">
+              <details>
+                <summary>
+                  <span class="badge"><span aria-hidden="true">SUTD</span><img src="assets/images/logos/sutd.png" alt=""></span>
+                  <span><strong class="timeline-item-title">Undergraduate Researcher - Singapore University of Technology & Design</strong>
+                    <span class="timeline-date">June 2025 - May 2026</span>
+                  </span>
+                </summary>
+              <p class="timeline-text">Researched computational drug design, membrane protein therapeutics, and neurodegenerative disease pathology under Prof. Desmond Loke. Second author of the review paper "Comprehensive review of amyloid nucleation, aggregation kinetics, intermediates, modifications, structures, and trials in neurodegenerative diseases," <b>published in <i>Chemical Engineering Journal</i></b>. Also co-authored the manuscript "Highly efficient, ultrashort-pulse electrothermal cancer therapy using polyethylene glycol (PEG-) based niobium carbide (Nb2C) MXene nanomaterials," which is under review. Prepared and delivered literature presentations on computational drug development for membrane protein targets, molecular pathology of neurodegenerative diseases by cryo-electron microscopy of amyloids, and hierarchical chemical determination of amyloid polymorphs in neurodegenerative disease.</p>
+              </details>
+            </li>
+            <li class="timeline-item">
+              <details>
+                <summary>
+                  <span class="badge"><span aria-hidden="true">R</span><img src="assets/images/logos/ricardo.png" alt=""></span>
+                  <span><strong class="timeline-item-title">Engineering Intern - Ricardo PLC's Prague Technical Centre</strong>
+                    <span class="timeline-date">October 2021</span>
+                  </span>
+                </summary>
+              <p class="timeline-text">Worked alongside senior mechanical engineers, software developers, and IT specialists on multidisciplinary engineering projects. Gained hands-on industry experience, strengthened technical and professional communication skills, and developed insight into engineering workflows within a global consulting environment.</p>
+              </details>
+            </li>
+          </ol>
+        </section>
+        <section class="timeline">
+          <div class="title-wrapper">
+            <h3 class="h3">Engineering Projects</h3>
+          </div>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <details>
+                <summary>
+                  <span class="badge"><span aria-hidden="true">Cal</span><img src="assets/images/logos/berkeley.png" alt=""></span>
+                  <span><strong class="timeline-item-title">Bimekizumab Bioprocess Design - Biochemical Engineering Team Project, UC Berkeley</strong>
+                    <span class="timeline-date">Fall 2026</span>
+                  </span>
+                </summary>
 
               <p class="timeline-text">Designed a commercial-scale manufacturing process for bimekizumab, a therapeutic monoclonal antibody targeting IL-17A and IL-17F to treat inflammatory diseases such as plaque psoriasis and psoriatic arthritis.</p>
 
-              <ul class="timeline-text" style="padding-left: 1.5em; margin: 10px 0;">
-                <li style="list-style-type: disc;">Developed a process flow diagram using SuperPro Designer, evaluating CHO cell culture, media formulation, downstream purification, product quality specifications, and process scale-up.</li>
-                <li style="list-style-type: disc;">Designed a facility with five 2,000 L single-use fed-batch bioreactors, targeting approximately 389 kg/year of purified bimekizumab at a titer of 4.0 g/L.</li>
-                <li style="list-style-type: disc;">Evaluated N-1 perfusion, projecting an increase in titer from 4.0 to 7.4 g/L and a 128% increase in volumetric productivity, reducing the required production bioreactors from five to three while maintaining annual production.</li>
-                <li style="list-style-type: disc;">Performed a techno-economic analysis, estimating a manufacturing cost of $194/g and comparing the economic feasibility of in-house and contract manufacturing.</li>
+              <ul class="timeline-text">
+                <li>Developed a process flow diagram using SuperPro Designer, evaluating CHO cell culture, media formulation, downstream purification, product quality specifications, and process scale-up.</li>
+                <li>Designed a facility with five 2,000 L single-use fed-batch bioreactors, targeting approximately 389 kg/year of purified bimekizumab at a titer of 4.0 g/L.</li>
+                <li>Evaluated N-1 perfusion, projecting an increase in titer from 4.0 to 7.4 g/L and a 128% increase in volumetric productivity, reducing the required production bioreactors from five to three while maintaining annual production.</li>
+                <li>Performed a techno-economic analysis, estimating a manufacturing cost of $194/g and comparing the economic feasibility of in-house and contract manufacturing.</li>
               </ul>
 
               <p class="timeline-text">Presented findings at a poster session.</p>
+                <a href="#bimekizumab">View project →</a>
+              </details>
             </li>
-
             <li class="timeline-item">
-              <h4 class="timeline-item-title">CO<sub>2</sub> to Ethanol Plant Design Project - Chemical Process Design Capstone Project, UC Berkeley</h4>
-              <span class="timeline-date">Fall 2026</span>
+              <details>
+                <summary>
+                  <span class="badge"><span aria-hidden="true">Cal</span><img src="assets/images/logos/berkeley.png" alt=""></span>
+                  <span><strong class="timeline-item-title">CO₂ to Ethanol Plant Design Project - Chemical Process Design Capstone Project, UC Berkeley</strong>
+                    <span class="timeline-date">Fall 2026</span>
+                  </span>
+                </summary>
 
               <p class="timeline-text">Designed an industrial-scale chemical plant for converting captured CO<sub>2</sub> into fuel-grade ethanol through electrocatalytic reduction as part of UC Berkeley's chemical engineering capstone project.</p>
 
-              <ul class="timeline-text" style="padding-left: 1.5em; margin: 10px 0;">
-                <li style="list-style-type: disc;">Designed a facility capable of processing 1.15 million metric tonnes of CO<sub>2</sub> annually, producing approximately 183 million gallons/year of 99.55 wt% ethanol, alongside acetone and oxygen by-products.</li>
-                <li style="list-style-type: disc;">Developed an Aspen Plus process model incorporating electrochemical conversion, CO<sub>2</sub> recycling, downstream separations, and molecular sieve dehydration.</li>
-                <li style="list-style-type: disc;">Evaluated material and energy balances, equipment sizing, heat integration, process safety, and environmental, societal, and cultural impacts.</li>
-                <li style="list-style-type: disc;">Performed a techno-economic analysis, projecting a ten-year net present value of $131 million for the Gulf Coast base case and evaluating Iceland as an alternative plant location.</li>
+              <ul class="timeline-text">
+                <li>Designed a facility capable of processing 1.15 million metric tonnes of CO<sub>2</sub> annually, producing approximately 183 million gallons/year of 99.55 wt% ethanol, alongside acetone and oxygen by-products.</li>
+                <li>Developed an Aspen Plus process model incorporating electrochemical conversion, CO<sub>2</sub> recycling, downstream separations, and molecular sieve dehydration.</li>
+                <li>Evaluated material and energy balances, equipment sizing, heat integration, process safety, and environmental, societal, and cultural impacts.</li>
+                <li>Performed a techno-economic analysis, projecting a ten-year net present value of $131 million for the Gulf Coast base case and evaluating Iceland as an alternative plant location.</li>
               </ul>
 
               <p class="timeline-text">Presented findings through a technical presentation and final design report.</p>
+                <a href="#capstone">View project →</a>
+              </details>
             </li>
           </ol>
         </section>
 
-        <section class="timeline">
-          <div class="title-wrapper">
-            <h3 class="h3">Experience</h3>
-          </div>
-          <ol class="timeline-list">
-            <li class="timeline-item">
-              <h4 class="timeline-item-title">Undergraduate Researcher - Merchant Lab, UC Berkeley</h4>
-              <span class="timeline-date">May 2026 - Present</span>
-              <p class="timeline-text">Conducting research in algal molecular biology and metal homeostasis under Prof. Sabeeha Merchant and Dr. Anne Glaesener. Investigating the function of Copper Response Regulator 1 (CRR1) in cellular metal economy and nutrient regulation in photosynthetic algae using cell culture, PCR, RT-qPCR, protein extraction, and immunoblotting.</p>
-            </li>
-            <li class="timeline-item">
-              <h4 class="timeline-item-title">Research Assistant - Molecular Foundry, Lawrence Berkeley National Laboratory</h4>
-              <span class="timeline-date">May 2026 - Present</span>
-              <p class="timeline-text">Conducting research at The Molecular Foundry, LBNL, in collaboration with Dr. Crysten Blaby and the Merchant Lab. Investigating algal metal homeostasis using bioinformatics, sequence and protein domain analysis, and structural modelling, with a focus on the evolutionary conservation and potential independent function of CRR1's cysteine-rich C-terminal region.</p>
-            </li>
-            <li class="timeline-item">
-              <h4 class="timeline-item-title">Medical Research Intern - Berkeley Pharma Tech</h4>
-              <span class="timeline-date">January 2026 - May 2026</span>
-              <p class="timeline-text">Conducted literature-based research on immune–brain interactions and neuroinflammation in Alzheimer’s disease. Co-authored the review paper "Microglia and Neuroinflammation in Alzheimer’s Disease: A Review," which is pending publication in the <i>Berkeley Pharma Tech Journal of Medicine (BPTJM)</i>.</p>
-            </li>
-            <li class="timeline-item">
-              <h4 class="timeline-item-title">Undergraduate Researcher - Singapore University of Technology & Design</h4>
-              <span class="timeline-date">June 2025 - May 2026</span>
-              <p class="timeline-text">Researched computational drug design, membrane protein therapeutics, and neurodegenerative disease pathology under Prof. Desmond Loke. Second author of the review paper "Comprehensive review of amyloid nucleation, aggregation kinetics, intermediates, modifications, structures, and trials in neurodegenerative diseases," <b>published in <i>Chemical Engineering Journal</i></b>. Also co-authored the manuscript "Highly efficient, ultrashort-pulse electrothermal cancer therapy using polyethylene glycol (PEG-) based niobium carbide (Nb2C) MXene nanomaterials," which is under review at <i>Advanced Materials</i>. Prepared and delivered literature presentations on computational drug development for membrane protein targets, molecular pathology of neurodegenerative diseases by cryo-electron microscopy of amyloids, and hierarchical chemical determination of amyloid polymorphs in neurodegenerative disease.</p>
-            </li>
-            <li class="timeline-item">
-              <h4 class="timeline-item-title">Engineering Intern - Ricardo PLC's Prague Technical Centre</h4>
-              <span class="timeline-date">October 2021</span>
-              <p class="timeline-text">Worked alongside senior mechanical engineers, software developers, and IT specialists on multidisciplinary engineering projects. Gained hands-on industry experience, strengthened technical and professional communication skills, and developed insight into engineering workflows within a global consulting environment.</p>
-            </li>
-          </ol>
+        <section>
+          <h3>Leadership and Extracurricular Activities</h3>
+          <p><strong>Cal Ice Hockey:</strong> Franchise all-time #3 player in goals and #5 in points</p>
+          <p><strong>Sigma Nu Beta Psi:</strong> Chaplain, LEAD Chair, Recruitment Chair</p>
+
         </section>
+        <section><h3>Technical Skills</h3><div data-skills></div></section>
+        <section><h3>Awards and Certifications</h3><div data-awards></div></section>
       </article>
 
 
@@ -261,160 +343,240 @@
           <h2 class="article-title">Portfolio</h2>
         </header>
 
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button aria-pressed="true">All</button>
+          <button aria-pressed="false">Engineering</button>
+          <button aria-pressed="false">Chemical Engineering Labs</button>
+          <button aria-pressed="false">Research</button>
+          <button aria-pressed="false">Chemistry Labs</button>
+          <button aria-pressed="false">Earlier Work</button>
+        </div>
         <section class="projects">
           <ul class="project-list">
-            <li class="project-item active">
-              <a href="assets/pdfs/The Suzuki Reaction.pdf" target="_blank" class="project-card">
+            <li class="project-item" data-category="engineering">
+              <a href="#bimekizumab" class="project-card">
+                <div class="project-card-content"><span class="project-tag">Poster Presentation</span>
+                  <h3 class="project-card-title">Bimekizumab Bioprocess Design</h3>
+                </div>
+                <div class="project-card-action">View project →</div>
+              </a>
+            </li>
+
+            <li class="project-item" data-category="engineering">
+              <a href="#capstone" class="project-card">
+                <div class="project-card-content"><span class="project-tag">Capstone project</span>
+                  <h3 class="project-card-title">CO₂-to-Ethanol Plant Design</h3>
+                </div>
+                <div class="project-card-action">View project →</div>
+              </a>
+            </li>
+
+            <li class="project-item" data-category="chemical">
+              <a href="assets/pdfs/DIST.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-card-content"><span class="project-tag">Lab Presentation</span>
+                  <h3 class="project-card-title">Water–Ethanol Distillation</h3>
+                </div>
+                <div class="project-card-action">View PDF →</div>
+              </a>
+            </li>
+
+            <li class="project-item" data-category="chemical">
+              <a href="assets/pdfs/MS.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-card-content"><span class="project-tag">Lab Presentation</span>
+                  <h3 class="project-card-title">Hollow-Fiber Membrane Air Separation</h3>
+                </div>
+                <div class="project-card-action">View PDF →</div>
+              </a>
+            </li>
+
+            <li class="project-item" data-category="chemical">
+              <a href="assets/pdfs/HX.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-card-content"><span class="project-tag">Lab Presentation</span>
+                  <h3 class="project-card-title">Heat Exchanger Effectiveness</h3>
+                </div>
+                <div class="project-card-action">View PDF →</div>
+              </a>
+            </li>
+
+            <li class="project-item" data-category="chemical">
+              <a href="assets/pdfs/FB.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-card-content"><span class="project-tag">Lab Presentation</span>
+                  <h3 class="project-card-title">Packed and Fluidized Beds</h3>
+                </div>
+                <div class="project-card-action">View PDF →</div>
+              </a>
+            </li>
+
+            <li class="project-item" data-category="chemical">
+              <a href="assets/pdfs/MT.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-card-content"><span class="project-tag">Lab Presentation</span>
+                  <h3 class="project-card-title">Evaporative Mass Transfer</h3>
+                </div>
+                <div class="project-card-action">View PDF →</div>
+              </a>
+            </li>
+
+            <li class="project-item" data-category="chemical">
+              <a href="assets/pdfs/HT.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-card-content"><span class="project-tag">Lab Presentation</span>
+                  <h3 class="project-card-title">Impinging Jet Heat Transfer</h3>
+                </div>
+                <div class="project-card-action">View PDF →</div>
+              </a>
+            </li>
+
+            <li class="project-item" data-category="chemistry">
+              <a href="assets/pdfs/The Suzuki Reaction.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
                 <div class="project-card-content">
                   <span class="project-tag">Lab Report</span>
                   <h3 class="project-card-title">The Suzuki Reaction</h3>
                 </div>
                 <div class="project-card-action">
                   <span>Read PDF</span>
-                  <ion-icon name="document-text-outline"></ion-icon>
+                  <svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM10 1v5h4M5 9h6M5 12h6"/></svg>
                 </div>
               </a>
             </li>
 
-            <li class="project-item active">
-              <a href="assets/pdfs/Identifying the Structure of an Aldehyde by Quantitative Analysis.pdf" target="_blank" class="project-card">
+            <li class="project-item" data-category="chemistry">
+              <a href="assets/pdfs/Identifying the Structure of an Aldehyde by Quantitative Analysis.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
                 <div class="project-card-content">
                   <span class="project-tag">Lab Report</span>
                   <h3 class="project-card-title">Identifying the Structure of an Aldehyde by Quantitative Analysis</h3>
                 </div>
                 <div class="project-card-action">
                   <span>Read PDF</span>
-                  <ion-icon name="document-text-outline"></ion-icon>
+                  <svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM10 1v5h4M5 9h6M5 12h6"/></svg>
                 </div>
               </a>
             </li>
 
-            <li class="project-item active">
-              <a href="assets/pdfs/The Wittig Reaction.pdf" target="_blank" class="project-card">
+            <li class="project-item" data-category="chemistry">
+              <a href="assets/pdfs/The Wittig Reaction.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
                 <div class="project-card-content">
                   <span class="project-tag">Lab Report</span>
                   <h3 class="project-card-title">The Wittig Reaction</h3>
                 </div>
                 <div class="project-card-action">
                   <span>Read PDF</span>
-                  <ion-icon name="document-text-outline"></ion-icon>
+                  <svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM10 1v5h4M5 9h6M5 12h6"/></svg>
                 </div>
               </a>
             </li>
 
-            <li class="project-item active">
-              <a href="assets/pdfs/Mark Rejna - Hierarchical chemical determination of amyloid polymorphs in neurodegenerative disease.pdf" target="_blank" class="project-card">
+            <li class="project-item" data-category="research">
+              <a href="assets/pdfs/Mark Rejna - Hierarchical chemical determination of amyloid polymorphs in neurodegenerative disease.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
                 <div class="project-card-content">
                   <span class="project-tag">Research Paper Review</span>
                   <h3 class="project-card-title">Hierarchical chemical determination of amyloid polymorphs in neurodegenerative disease</h3>
                 </div>
                 <div class="project-card-action">
                   <span>Read PDF</span>
-                  <ion-icon name="document-text-outline"></ion-icon>
+                  <svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM10 1v5h4M5 9h6M5 12h6"/></svg>
                 </div>
               </a>
             </li>
 
-            <li class="project-item active">
-              <a href="assets/pdfs/Mark Rejna - Molecular pathology of neurodegenerative diseases by cryo-EM of amyloids.pdf" target="_blank" class="project-card">
+            <li class="project-item" data-category="research">
+              <a href="assets/pdfs/Mark Rejna - Molecular pathology of neurodegenerative diseases by cryo-EM of amyloids.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
                 <div class="project-card-content">
                   <span class="project-tag">Research Paper Review</span>
                   <h3 class="project-card-title">Molecular pathology of neurodegenerative diseases by cryo-EM of amyloids</h3>
                 </div>
                 <div class="project-card-action">
                   <span>Read PDF</span>
-                  <ion-icon name="document-text-outline"></ion-icon>
+                  <svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM10 1v5h4M5 9h6M5 12h6"/></svg>
                 </div>
               </a>
             </li>
 
-            <li class="project-item active">
-              <a href="assets/pdfs/Mark Rejna - Computational drug development for membrane protein targets.pdf" target="_blank" class="project-card">
+            <li class="project-item" data-category="research">
+              <a href="assets/pdfs/Mark Rejna - Computational drug development for membrane protein targets.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
                 <div class="project-card-content">
                   <span class="project-tag">Research Paper Review</span>
                   <h3 class="project-card-title">Computational drug development for membrane protein targets</h3>
                 </div>
                 <div class="project-card-action">
                   <span>Read PDF</span>
-                  <ion-icon name="document-text-outline"></ion-icon>
+                  <svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM10 1v5h4M5 9h6M5 12h6"/></svg>
                 </div>
               </a>
             </li>
 
-            <li class="project-item active">
-              <a href="assets/pdfs/Synthesis of Methyl Diantilis.pdf" target="_blank" class="project-card">
+            <li class="project-item" data-category="chemistry">
+              <a href="assets/pdfs/Synthesis of Methyl Diantilis.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
                 <div class="project-card-content">
                   <span class="project-tag">Lab Report</span>
                   <h3 class="project-card-title">Synthesis of Methyl Diantilis</h3>
                 </div>
                 <div class="project-card-action">
                   <span>Read PDF</span>
-                  <ion-icon name="document-text-outline"></ion-icon>
+                  <svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM10 1v5h4M5 9h6M5 12h6"/></svg>
                 </div>
               </a>
             </li>
 
-            <li class="project-item active">
-              <a href="assets/pdfs/Identification of an Unknown Weak Acid.pdf" target="_blank" class="project-card">
+            <li class="project-item" data-category="chemistry">
+              <a href="assets/pdfs/Identification of an Unknown Weak Acid.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
                 <div class="project-card-content">
                   <span class="project-tag">Lab Report</span>
                   <h3 class="project-card-title">Identification of Unknown Weak Acid</h3>
                 </div>
                 <div class="project-card-action">
                   <span>Read PDF</span>
-                  <ion-icon name="document-text-outline"></ion-icon>
+                  <svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM10 1v5h4M5 9h6M5 12h6"/></svg>
                 </div>
               </a>
             </li>
 
-            <li class="project-item active">
-              <a href="assets/pdfs/Extended Essay.pdf" target="_blank" class="project-card">
+            <li class="project-item" data-category="earlier">
+              <a href="assets/pdfs/Extended Essay.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
                 <div class="project-card-content">
                   <span class="project-tag">Physics EE</span>
                   <h3 class="project-card-title">Extended Essay: Eddy Current Brakes</h3>
                 </div>
                 <div class="project-card-action">
                   <span>Read PDF</span>
-                  <ion-icon name="document-text-outline"></ion-icon>
+                  <svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM10 1v5h4M5 9h6M5 12h6"/></svg>
                 </div>
               </a>
             </li>
 
-            <li class="project-item active">
-              <a href="assets/pdfs/Physics IA - Determining how resistance affects the rate at which a capacitor charges.pdf" target="_blank" class="project-card">
+            <li class="project-item" data-category="earlier">
+              <a href="assets/pdfs/Physics IA - Determining how resistance affects the rate at which a capacitor charges.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
                 <div class="project-card-content">
                   <span class="project-tag">HL Physics IA</span>
                   <h3 class="project-card-title">To determine how resistance affects the rate at which a capacitor charges</h3>
                 </div>
                 <div class="project-card-action">
                   <span>Read PDF</span>
-                  <ion-icon name="document-text-outline"></ion-icon>
+                  <svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM10 1v5h4M5 9h6M5 12h6"/></svg>
                 </div>
               </a>
             </li>
 
-            <li class="project-item active">
-              <a href="assets/pdfs/Math IA - Modelling Simple Harmonic Damping of a Swing.pdf" target="_blank" class="project-card">
+            <li class="project-item" data-category="earlier">
+              <a href="assets/pdfs/Math IA - Modelling Simple Harmonic Damping of a Swing.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
                 <div class="project-card-content">
                   <span class="project-tag">HL Math AA IA</span>
                   <h3 class="project-card-title">Modelling Simple Harmonic Damping of a Swing</h3>
                 </div>
                 <div class="project-card-action">
                   <span>Read PDF</span>
-                  <ion-icon name="document-text-outline"></ion-icon>
+                  <svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM10 1v5h4M5 9h6M5 12h6"/></svg>
                 </div>
               </a>
             </li>
 
-            <li class="project-item active">
-              <a href="assets/pdfs/Chemistry IA - Determining the Activation Energy of an Iodine Clock Reaction.pdf" target="_blank" class="project-card">
+            <li class="project-item" data-category="earlier">
+              <a href="assets/pdfs/Chemistry IA - Determining the Activation Energy of an Iodine Clock Reaction.pdf" target="_blank" rel="noopener noreferrer" class="project-card">
                 <div class="project-card-content">
                   <span class="project-tag">HL Chemistry IA</span>
                   <h3 class="project-card-title">Determining the Activation Energy of an Iodine Clock Reaction</h3>
                 </div>
                 <div class="project-card-action">
                   <span>Read PDF</span>
-                  <ion-icon name="document-text-outline"></ion-icon>
+                  <svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM10 1v5h4M5 9h6M5 12h6"/></svg>
                 </div>
               </a>
             </li>
@@ -422,89 +584,172 @@
         </section>
       </article>
 
+      <!-- EDIT PROJECT: Bimekizumab Bioprocess Design -->
+      <article data-page="bimekizumab" hidden>
+        <a href="#portfolio">← Portfolio</a>
+        <h2 class="article-title">Bimekizumab Bioprocess Design</h2>
+        <p>UC Berkeley · Fall 2026 · Biochemical engineering project</p>
+        <div class="draft">
+          <section><h3>Overview</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>Project objectives</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>My contribution</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>Process flow diagram</h3>
+            <p>Coming soon</p>
+            <!-- <img src="assets/images/bimekizumab-flow.png" alt="Process flow diagram"> -->
+          </section>
+          <section><h3>Key engineering decisions</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>Economic analysis</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>Results and conclusions</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>Software used</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>Project files</h3>
+            <a href="assets/pdfs/Bimekizumab Poster.pdf" target="_blank" rel="noopener noreferrer">View Poster ↗</a>
+          </section>
+        </div>
+      </article>
+
+      <!-- EDIT PROJECT: CO₂-to-Ethanol Plant Design -->
+      <article data-page="capstone" hidden>
+        <a href="#portfolio">← Portfolio</a>
+        <h2 class="article-title">CO₂-to-Ethanol Plant Design</h2>
+        <p>UC Berkeley · Fall 2026 · Chemical engineering capstone project</p>
+        <div class="draft">
+          <section><h3>Overview</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>Project objectives</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>My contribution</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>Process flow diagram</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>Key engineering decisions</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>Economic analysis</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>Results and conclusions</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>Software used</h3>
+            <p>Coming soon</p>
+          </section>
+          <section><h3>Project files</h3>
+            <a href="assets/pdfs/Team C Final Report.pdf" target="_blank" rel="noopener noreferrer">View Report ↗</a>
+            <br>
+            <a href="assets/pdfs/Team C Final Presentation.pdf" target="_blank" rel="noopener noreferrer">View Presentation ↗</a>
+          </section>
+        </div>
+      </article>
       <article class="research" data-page="research">
         <header>
           <h2 class="article-title">Research Overview</h2>
         </header>
-        
-        <!-- Section 1: Active Research Areas -->
-        <section class="about-text">
-          <h3 class="h3 section-subtitle" style="margin-top: 0;">Active Research Areas</h3>
-          <div class="research-area-item" style="margin-bottom: 20px;">
-            <h4 class="h4" style="color: var(--accent); font-size: 16px; font-weight: 600; margin-bottom: 4px;">Algal Molecular Biology and Metal Homeostasis</h4>
-            <p style="color: var(--text-main); text-align: justify;">
+
+        <section>
+          <h3>Publications</h3>
+          <div class="paper">
+            <span class="status s0">Published</span> Second Author
+            <h4>Comprehensive review of amyloid nucleation, aggregation kinetics, intermediates, modifications, structures, and trials in neurodegenerative diseases</h4>
+            <p><i>Chemical Engineering Journal</i>, 550, 183964 (2026)</p>
+            <a href="https://doi.org/10.1016/j.cej.2026.183964" target="_blank" rel="noopener noreferrer">View publication ↗</a>
+          </div>
+          <div class="paper">
+            <span class="status s1">Under review</span> Co-Author
+            <h4>Highly efficient, ultrashort-pulse electrothermal cancer therapy using polyethylene glycol (PEG-) based niobium carbide (Nb2C) MXene nanomaterials</h4>
+            <p><i>Particle & Particle Systems Characterization</i></p>
+          </div>
+          <div class="paper">
+            <span class="status s2">Pending publication</span> Co-Author
+            <h4>Microglia and Neuroinflammation in Alzheimer’s Disease: A Review</h4>
+            <p><i>Berkeley Pharma Tech Journal of Medicine (BPTJM)</i></p>
+          </div>
+        </section>
+        <section><h3>Research Projects</h3>
+          <div class="lab">
+            <h4>CRR1 and metal homeostasis</h4>
+            <small>Merchant Lab, UC Berkeley · May 2026 - Present</small>
+            <p>Conducting research in algal molecular biology and metal homeostasis under Prof. Sabeeha Merchant and Dr. Anne Glaesener. Investigating the function of Copper Response Regulator 1 (CRR1) in cellular metal economy and nutrient regulation in photosynthetic algae using cell culture, PCR, RT-qPCR, protein extraction, and immunoblotting.</p>
+          </div>
+          <div class="lab">
+            <h4>Evolution of the CRR1 protein</h4>
+            <small>Molecular Foundry, Lawrence Berkeley National Laboratory · May 2026 - Present</small>
+            <p>Conducting research at The Molecular Foundry, LBNL, in collaboration with Dr. Crysten Blaby and the Merchant Lab. Investigating algal metal homeostasis using bioinformatics, sequence and protein domain analysis, and structural modelling, with a focus on the evolutionary conservation and potential independent function of CRR1's cysteine-rich C-terminal region.</p>
+          </div>
+          <div class="lab">
+            <h4>Drug discovery and amyloid aggregation</h4>
+            <small>Singapore University of Technology & Design · June 2025 - May 2026</small>
+            <p>Researched computational drug design, membrane protein therapeutics, and neurodegenerative disease pathology under Prof. Desmond Loke.</p>
+          </div>
+          <div class="lab">
+            <h4>Microglia in Alzheimer’s disease</h4>
+            <small>Berkeley Pharma Tech · January 2026 - May 2026</small>
+            <p>Conducted literature-based research on immune–brain interactions and neuroinflammation in Alzheimer’s disease.</p>
+          </div>
+        </section>
+        <details class="areas"><summary>Research interests</summary>
+          <div class="research-area-item">
+            <h4 class="h4">Algal Molecular Biology and Metal Homeostasis</h4>
+            <p>
               Investigating copper-associated metal trafficking, nutrient regulation, and cellular metal economy in photosynthetic algae through experimental and computational approaches. This work aims to better understand how algae maintain metal homeostasis and adapt to changing environmental conditions.
             </p>
           </div>
 
-          <div class="research-area-item" style="margin-bottom: 20px;">
-            <h4 class="h4" style="color: var(--accent); font-size: 16px; font-weight: 600; margin-bottom: 4px;">Systems Biology and Computational Biotechnology</h4>
-            <p style="color: var(--text-main); text-align: justify;">
+          <div class="research-area-item">
+            <h4 class="h4">Systems Biology and Computational Biotechnology</h4>
+            <p>
               Developing and applying bioinformatics pipelines, data-driven analysis methods, and AI-assisted computational tools to generate and test biological hypotheses. Current projects focus on uncovering regulatory pathways involved in metal utilization and nutrient sensing in algae.
             </p>
           </div>
 
-          <div class="research-area-item" style="margin-bottom: 20px;">
-            <h4 class="h4" style="color: var(--accent); font-size: 16px; font-weight: 600; margin-bottom: 4px;">Neurodegenerative Disease Mechanisms</h4>
-            <p style="color: var(--text-main); text-align: justify;">
+          <div class="research-area-item">
+            <h4 class="h4">Neurodegenerative Disease Mechanisms</h4>
+            <p>
               Studying the molecular mechanisms underlying neurodegenerative diseases, particularly the roles of amyloid aggregation, protein misfolding, neuroinflammation, and immune-brain interactions in disorders such as Alzheimer's disease.
             </p>
           </div>
 
           <div class="research-area-item">
-            <h4 class="h4" style="color: var(--accent); font-size: 16px; font-weight: 600; margin-bottom: 4px;">Computational Drug Discovery and Protein Therapeutics</h4>
-            <p style="color: var(--text-main); text-align: justify;">
+            <h4 class="h4">Computational Drug Discovery and Protein Therapeutics</h4>
+            <p>
               Interested in the use of computational approaches for therapeutic development, including membrane protein targeting, structure prediction, molecular modeling, and rational drug design for complex diseases.
             </p>
           </div>
-        </section>
-
-        <!-- Publications Section -->
-        <section class="about-text" style="margin-top: 35px;">
-          <h3 class="h3 section-subtitle">Publications</h3>
-          <ul class="publications-card-list">
-            <li class="publication-card">
-              <p><b>Second Author</b>, “Comprehensive review of amyloid nucleation, aggregation kinetics, intermediates, modifications, structures, and trials in neurodegenerative diseases.” <b>Published in <i>Chemical Engineering Journal</i>.</b></p>
-            </li>
-            <li class="publication-card">
-              <p><b>Co-Author</b>, “Highly efficient, ultrashort-pulse electrothermal cancer therapy using polyethylene glycol (PEG-) based niobium carbide (Nb2C) MXene nanomaterials.” <b>Under review at <i>Particle & Particle Systems Characterization</i>.</bb></p>
-            </li>
-            <li class="publication-card">
-              <p><b>Co-Author</b>, “Microglia and Neuroinflammation in Alzheimer’s Disease: A Review.” Pending publication at <i>Berkeley Pharma Tech Journal of Medicine (BPTJM)</i>.</p>
-            </li>
-          </ul>
-        </section>
-
-        <!-- Section 2: Molecular Biology & Biochemistry Techniques -->
-        <section class="about-text" style="margin-top: 35px;">
-          <h3 class="h3 section-subtitle">Molecular Biology & Biochemistry Techniques</h3>
-          <p>Molecular cloning, PCR, gradient PCR, Gibson assembly, agarose gel electrophoresis, gel extraction, plasmid purification, DNA sequencing analysis, RNA extraction, reverse transcription, RT-qPCR, bacterial transformation & culture, cell lysis (freeze-thaw, sonication), recombinant protein expression, protein purification (affinity chromatography/IMAC), SDS-PAGE, Ponceau S staining & Western blotting (primary antibody incubation), protein and DNA quantification (BCA, spectrophotometry), fluorescence assays.
-          </p>
-        </section>
-
-        <!-- Section 3: Chemical & Analytical Techniques -->
-        <section class="about-text" style="margin-top: 35px;">
-          <h3 class="h3 section-subtitle">Chemical & Analytical Techniques</h3>
-          <p>
-            HPLC, GC, ion exchange chromatography, ¹H & ¹³C NMR spectroscopy, absorbance & fluorescence spectroscopy, flash kinetics spectroscopy, MP-AES, potentiometry, liquid-liquid extraction, recrystallization, organic synthesis, polymer synthesis & recycling.
-          </p>
-        </section>
-
-        <!-- Section 4: Unit Operations Laboratory Techniques -->
-        <section class="about-text" style="margin-top: 35px;">
-          <h3 class="h3 section-subtitle">Unit Operations Laboratory Techniques</h3>
-          <p>
-            Distillation, reverse osmosis, membrane-based gas separation, mass transfer, heat transfer, heat exchangers, sucrose inversion kinetics, packed and fluidised beds, centrifugal pumps, flow measurement.
-          </p>
-        </section>
-
-      <!-- Section 5: Software and Computational Tools -->
-        <section class="about-text" style="margin-top: 35px;">
-          <h3 class="h3 section-subtitle">Software and Computational Tools</h3>
-          <p><b>Process modelling and simulation:</b> Aspen Plus, SuperPro Designer, COMSOL Multiphysics, MATLAB, Simulink.</p>
-          <p><b>Programming:</b> Python, pandas, Java, SQL, PHP.</p>
-          <p><b>Bioinformatics:</b> Phytozome, PhycoCosm, UniProt, NCBI BLAST, HMMER, Foldseek, MUSCLE, ESPript.</p>
-          <p><b>Molecular and chemical Software:</b> Benchling, AlphaFold 3, UCSF ChimeraX, Mnova, ChemDraw.</p>
+        </details>
+        <section><h3>Technical Skills</h3>
+          <div id="skills">
+            <h4>Molecular Biology & Biochemistry Techniques</h4>
+            <ul class="tags"><li>Molecular cloning</li><li>PCR</li><li>gradient PCR</li><li>Gibson assembly</li><li>agarose gel electrophoresis</li><li>gel extraction</li><li>plasmid purification</li><li>DNA sequencing analysis</li><li>RNA extraction</li><li>reverse transcription</li><li>RT-qPCR</li><li>bacterial transformation & culture</li><li>cell lysis (freeze-thaw, sonication)</li><li>recombinant protein expression</li><li>protein purification (affinity chromatography/IMAC)</li><li>SDS-PAGE</li><li>Ponceau S staining & Western blotting (primary antibody incubation)</li><li>protein and DNA quantification (BCA, spectrophotometry)</li><li>fluorescence assays</li></ul>
+            <h4>Chemical & Analytical Techniques</h4>
+            <ul class="tags"><li>HPLC</li><li>GC</li><li>ion exchange chromatography</li><li>¹H & ¹³C NMR spectroscopy</li><li>absorbance & fluorescence spectroscopy</li><li>flash kinetics spectroscopy</li><li>MP-AES</li><li>potentiometry</li><li>liquid-liquid extraction</li><li>recrystallization</li><li>organic synthesis</li><li>polymer synthesis & recycling</li></ul>
+            <h4>Unit Operations Laboratory Techniques</h4>
+            <ul class="tags"><li>Distillation</li><li>reverse osmosis</li><li>membrane-based gas separation</li><li>mass transfer</li><li>heat transfer</li><li>heat exchangers</li><li>sucrose inversion kinetics</li><li>packed and fluidised beds</li><li>centrifugal pumps</li><li>flow measurement</li></ul>
+            <h4>Process modelling and simulation</h4>
+            <ul class="tags"><li>Aspen Plus</li><li>SuperPro Designer</li><li>COMSOL Multiphysics</li><li>MATLAB</li><li>Simulink</li></ul>
+            <h4>Programming</h4>
+            <ul class="tags"><li>Python</li><li>pandas</li><li>Java</li><li>SQL</li><li>PHP</li></ul>
+            <h4>Bioinformatics</h4>
+            <ul class="tags"><li>Phytozome</li><li>PhycoCosm</li><li>UniProt</li><li>NCBI BLAST</li><li>HMMER</li><li>Foldseek</li><li>MUSCLE</li><li>ESPript</li></ul>
+            <h4>Molecular and chemical Software</h4>
+            <ul class="tags"><li>Benchling</li><li>AlphaFold 3</li><li>UCSF ChimeraX</li><li>Mnova</li><li>ChemDraw</li></ul>
+          </div>
         </section>
       </article>
 
@@ -512,15 +757,16 @@
         <header>
           <h2 class="article-title">Contact</h2>
         </header>
-        <p class="contact-text">Please feel free to connect via the form below, or directly through email at <strong>mark.rejna@berkeley.edu</strong>.</p>
+        <p class="contact-text">Please feel free to connect via the form below, or directly through email at <a href="mailto:mark.rejna@berkeley.edu">mark.rejna@berkeley.edu</a> or <a href="mailto:mark.rejna@gmail.com">mark.rejna@gmail.com</a>.</p>
         
         <section class="contact-form">
           <form action="https://formspree.io/f/mdkzerzy" method="POST" class="form" data-form>
             <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+
+              <label>Full name<input class="form-input" name="fullname" autocomplete="name" required></label>
+              <label>Email address<input class="form-input" name="email" type="email" autocomplete="email" required></label>
             </div>
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+            <label>Message<textarea class="form-input" name="message" required></textarea></label>
             <button class="form-btn" type="submit" data-form-btn>
               <span>Send Message</span>
             </button>
@@ -530,11 +776,57 @@
 
     </div>
   </main>
+  <script>
+    const find = selector => document.querySelector(selector);
+    const all = selector => [...document.querySelectorAll(selector)];
+    // Share skills and awards between pages, keeping one editable copy.
+    find('[data-skills]').append(...all('#skills > *').map(node => node.cloneNode(true)));
+    find('[data-awards]').append(...all('.awards-list, .cert-list').map(node => node.cloneNode(true)));
 
-  <script src="./assets/js/script.js"></script>
+    for (const img of all('.avatar-box img, .badge img')) {
+      const fallback = () => img.hidden = true;
+      img.addEventListener('error', fallback);
+      if (img.complete && !img.naturalWidth) fallback();
+    }
+    const toggle = find('#toggle');
+    toggle.onclick = () => toggle.setAttribute('aria-expanded', toggle.getAttribute('aria-expanded') !== 'true');
+
+    const filters = all('.filters button');
+    filters.forEach(button => button.onclick = () => {
+      const category = button.textContent.toLowerCase().split(' ')[0];
+      filters.forEach(item => item.setAttribute('aria-pressed', item === button));
+      all('.project-item').forEach(card => {
+        card.hidden = category !== 'all' && !card.dataset.category.split(' ').includes(category);
+      });
+    });
+
+    function navigate(event) {
+      const page = all('[data-page]').find(node => node.dataset.page === location.hash.slice(1)) || find('.about');
+      for (const node of all('[data-page]')) node.hidden = node !== page;
+      const current = page.querySelector('.draft') ? '#portfolio' : '#' + page.dataset.page;
+      for (const link of all('.navbar-link')) {
+        if (link.hash === current) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      }
+      const title = page.querySelector('h2');
+      document.title = title.textContent + ' | Mark Rejna';
+      if (event) {
+        title.tabIndex = -1;
+        title.focus({preventScroll:true});
+      }
+      window.scrollTo(0, 0);
+    }
+    window.addEventListener('hashchange', navigate);
+    navigate();
+    // Keep analytics off in local previews.
+    if (location.protocol === 'https:' && !['localhost','127.0.0.1'].includes(location.hostname)) {
+      const counter = document.createElement('script');
+      counter.dataset.goatcounter = 'https://markrejna.goatcounter.com/count';
+      counter.src = 'https://gc.zgo.at/count.js';
+      document.head.append(counter);
+    }
+  </script>
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-  <script data-goatcounter="https://markrejna.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-
 </body>
 </html>
